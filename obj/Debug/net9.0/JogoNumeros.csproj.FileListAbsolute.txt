@@ -1,0 +1,15 @@
+C:\Users\Isabella\source\repos\JogoNumeros\bin\Debug\net9.0\JogoNumeros.exe
+C:\Users\Isabella\source\repos\JogoNumeros\bin\Debug\net9.0\JogoNumeros.deps.json
+C:\Users\Isabella\source\repos\JogoNumeros\bin\Debug\net9.0\JogoNumeros.runtimeconfig.json
+C:\Users\Isabella\source\repos\JogoNumeros\bin\Debug\net9.0\JogoNumeros.dll
+C:\Users\Isabella\source\repos\JogoNumeros\bin\Debug\net9.0\JogoNumeros.pdb
+C:\Users\Isabella\source\repos\JogoNumeros\obj\Debug\net9.0\JogoNumeros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Isabella\source\repos\JogoNumeros\obj\Debug\net9.0\JogoNumeros.AssemblyInfoInputs.cache
+C:\Users\Isabella\source\repos\JogoNumeros\obj\Debug\net9.0\JogoNumeros.AssemblyInfo.cs
+C:\Users\Isabella\source\repos\JogoNumeros\obj\Debug\net9.0\JogoNumeros.csproj.CoreCompileInputs.cache
+C:\Users\Isabella\source\repos\JogoNumeros\obj\Debug\net9.0\JogoNumeros.sourcelink.json
+C:\Users\Isabella\source\repos\JogoNumeros\obj\Debug\net9.0\JogoNumeros.dll
+C:\Users\Isabella\source\repos\JogoNumeros\obj\Debug\net9.0\refint\JogoNumeros.dll
+C:\Users\Isabella\source\repos\JogoNumeros\obj\Debug\net9.0\JogoNumeros.pdb
+C:\Users\Isabella\source\repos\JogoNumeros\obj\Debug\net9.0\JogoNumeros.genruntimeconfig.cache
+C:\Users\Isabella\source\repos\JogoNumeros\obj\Debug\net9.0\ref\JogoNumeros.dll
